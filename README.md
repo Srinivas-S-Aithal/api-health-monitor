@@ -54,8 +54,3 @@ curl localhost:8000/services/1/stats
 
 ## Settings (environment variables)
 `CHECK_INTERVAL` (30), `REQUEST_TIMEOUT` (5), `SLOW_THRESHOLD_MS` (1000), `DB_PATH`, `LOG_DIR`
-
-## Tests
-```bash
-pytest
-```
