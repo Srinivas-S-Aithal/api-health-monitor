@@ -1,0 +1,12 @@
+services:
+  monitor:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - CHECK_INTERVAL=30
+      - REQUEST_TIMEOUT=5
+      - SLOW_THRESHOLD_MS=1000
+    volumes:
+      - ./data:/app/data     # keeps the SQLite database after the container stops
+      - ./logs:/app/logs     # keeps the log files on your machine
